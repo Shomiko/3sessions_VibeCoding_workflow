@@ -1,0 +1,12 @@
+{
+  "name": "three-session-workflow",
+  "description": "The three-docs, three-sessions workflow for AI coding agents",
+  "owner": { "name": "Shomiko" },
+  "plugins": [
+    {
+      "name": "three-session",
+      "source": "./",
+      "description": "Plan → build → accept skills and rule templates"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "three-session",
+  "description": "Three docs, three sessions: a plan → build → accept workflow for owners who direct AI coding agents instead of writing code.",
+  "version": "1.0.0",
+  "author": { "name": "Shomiko" },
+  "homepage": "https://github.com/Shomiko/3sessions_VibeCoding_workflow",
+  "license": "MIT",
+  "keywords": ["workflow", "agents", "definition-of-done", "scrum"]
+}
