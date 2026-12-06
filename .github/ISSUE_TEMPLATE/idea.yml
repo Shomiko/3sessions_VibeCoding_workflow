@@ -1,0 +1,11 @@
+name: 建议或使用分享 / Idea or experience report
+description: 改进建议，或分享你用这个工作流的情况 / Suggest an improvement or share how the workflow went for you
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 内容 / Details
+      description: 用什么工具、什么项目、哪里好用、哪里卡住 / Which tool, what project, what worked, where it got stuck
+    validations:
+      required: true

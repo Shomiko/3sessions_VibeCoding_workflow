@@ -1,0 +1,26 @@
+name: 问题 / Problem
+description: 某个提示词、技能或模板没按预期工作 / A prompt, skill or template didn't work as expected
+labels: [bug]
+body:
+  - type: dropdown
+    id: tool
+    attributes:
+      label: 工具 / Tool
+      multiple: true
+      options: [Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, Chat app / 聊天应用, Other / 其他]
+    validations:
+      required: true
+  - type: dropdown
+    id: part
+    attributes:
+      label: 哪部分 / Which part
+      multiple: true
+      options: [Planning session / 规划会话, Development session / 开发会话, Acceptance session / 验收会话, Setup and templates / 安装和模板, Plugin install / 插件安装, README]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么，期望是什么 / What happened, and what you expected
+    validations:
+      required: true
