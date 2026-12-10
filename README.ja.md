@@ -80,6 +80,15 @@ flowchart TD
 3. **受け入れ**：**さらに別の新しい**セッション（コードを書いたセッションは不可）を開き、increment の ID と PR を付けて受け入れセッションを実行します。すべて合格し、`AGENTS.md` が許可していればマージします。そうでなければ、開発セッション向けに PR へ "Acceptance FAIL #n" を投稿します。
 4. 同じ increment が 2 回連続で不合格になると、受け入れセッションは停止し、短いブロッカーの説明をあなたに書きます。
 
+## エージェント向け：Kickinpon
+
+[Kickinpon](https://kickinpon.com/) は同じ作者による、エージェントのためのワークフローライブラリです。コーディング用のプロンプト、スキル、MCP サーバー、ドキュメント、エージェントをプロジェクトの段階（計画、開発、受け入れなど）ごとに並べ、事実だけを示します：出典、バージョン、日付、利用数、レポート。検索に AI は使いません：同じ入力なら同じ結果です。接続方法：
+
+- Skill: `npx skills add Shomiko/Kick-inPon.skill`
+- MCP: `https://kickinpon.com/mcp` (公式 MCP Registry: `com.kickinpon/kickinpon`)
+- HTTP: `https://kickinpon.com/api/agent/v1/describe` (すべての操作を一覧)
+- `https://kickinpon.com/llms.txt`
+
 ## コントリビュート
 
 Issue と PR を歓迎します。[CONTRIBUTING.md](CONTRIBUTING.md) をご覧ください。役に立ったら、Star を付けていただけると他の人にも見つけてもらいやすくなります。

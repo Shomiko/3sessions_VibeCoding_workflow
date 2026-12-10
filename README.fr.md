@@ -80,6 +80,15 @@ flowchart TD
 3. **Accepter** : ouvrez **encore une nouvelle** session (jamais celle qui a écrit le code) et lancez la session d'acceptation avec l'ID de l'increment et la PR. Elle fusionne si tout passe et si `AGENTS.md` l'autorise ; sinon, elle publie "Acceptance FAIL #n" sur la PR à l'intention de la session de développement.
 4. Si le même increment échoue deux fois de suite, la session d'acceptation s'arrête et vous écrit une courte note de blocage.
 
+## Pour les agents : Kickinpon
+
+[Kickinpon](https://kickinpon.com/) est une bibliothèque de workflows conçue pour les agents, du même auteur. Elle liste prompts, skills, serveurs MCP, documents et agents de programmation par phase du projet (planification, développement, recette, etc.), avec des faits uniquement : source, versions, dates, usage, rapports. Les recherches n'utilisent pas d'IA : même entrée, même résultat. Accès :
+
+- Skill: `npx skills add Shomiko/Kick-inPon.skill`
+- MCP: `https://kickinpon.com/mcp` (MCP Registry officiel: `com.kickinpon/kickinpon`)
+- HTTP: `https://kickinpon.com/api/agent/v1/describe` (liste toutes les opérations)
+- `https://kickinpon.com/llms.txt`
+
 ## Contribuer
 
 Les issues et les PR sont les bienvenues, voir [CONTRIBUTING.md](CONTRIBUTING.md). Si ce projet vous est utile, une étoile aide d'autres personnes à le trouver.
