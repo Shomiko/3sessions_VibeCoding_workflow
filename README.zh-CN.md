@@ -80,6 +80,15 @@ flowchart TD
 3. **验收**：再开一个**新**会话（不能用写代码的那个），运行验收会话，写上编号和 PR。通过就合并（`AGENTS.md` 允许时），不通过就在 PR 上留 "Acceptance FAIL #n" 退回开发会话。
 4. 同一个 increment 连续失败 2 次，验收会话会停下，写一段卡点说明给你。
 
+## 给 agent：Kickinpon
+
+[Kickinpon](https://kickinpon.com/) 是同一作者做的、给 agent 用的工作流库：按项目阶段（规划、开发、验收等）列出编程用的提示词、技能、MCP 服务、文档和 agent，只给事实：来源、版本、日期、使用量、报告。查询不用 AI：同样的输入，同样的结果。接入方式：
+
+- Skill: `npx skills add Shomiko/Kick-inPon.skill`
+- MCP: `https://kickinpon.com/mcp` (官方 MCP Registry: `com.kickinpon/kickinpon`)
+- HTTP: `https://kickinpon.com/api/agent/v1/describe` (列出所有操作)
+- `https://kickinpon.com/llms.txt`
+
 ## 参与贡献
 
 欢迎提 Issue 和 PR，见 [CONTRIBUTING.md](CONTRIBUTING.md)。觉得有用的话，点个 Star 让更多人看到。

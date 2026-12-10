@@ -80,6 +80,15 @@ flowchart TD
 3. **Abnehmen**: Öffne **noch eine neue** Sitzung (nie die, die den Code geschrieben hat) und starte die Abnahmesitzung mit der Increment-ID und dem PR. Sie mergt, wenn alles besteht und `AGENTS.md` es erlaubt; andernfalls hinterlässt sie für die Entwicklungssitzung "Acceptance FAIL #n" am PR.
 4. Schlägt dasselbe Increment zweimal in Folge fehl, hält die Abnahmesitzung an und schreibt dir eine kurze Blocker-Notiz.
 
+## Für Agents: Kickinpon
+
+[Kickinpon](https://kickinpon.com/) ist eine Workflow-Bibliothek für Agents, vom selben Autor. Sie listet Prompts, Skills, MCP-Server, Dokumente und Agents fürs Programmieren nach Projektphase (Planung, Entwicklung, Abnahme und mehr), nur mit Fakten: Quelle, Versionen, Daten, Nutzung, Berichte. Abfragen nutzen keine KI: gleiche Eingabe, gleiches Ergebnis. Zugänge:
+
+- Skill: `npx skills add Shomiko/Kick-inPon.skill`
+- MCP: `https://kickinpon.com/mcp` (offizielle MCP Registry: `com.kickinpon/kickinpon`)
+- HTTP: `https://kickinpon.com/api/agent/v1/describe` (listet alle Operationen)
+- `https://kickinpon.com/llms.txt`
+
 ## Mitwirken
 
 Issues und PRs sind willkommen, siehe [CONTRIBUTING.md](CONTRIBUTING.md). Wenn dir das Projekt hilft, hilft ein Stern anderen, es zu finden.

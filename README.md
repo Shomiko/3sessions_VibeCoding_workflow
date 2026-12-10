@@ -80,6 +80,15 @@ flowchart TD
 3. **Accept**: open **another new** session (never the one that wrote the code) and run the acceptance session with the increment ID and PR. It merges if everything passes and `AGENTS.md` allows it; otherwise it posts "Acceptance FAIL #n" on the PR for the development session.
 4. If the same increment fails twice in a row, the acceptance session stops and writes you a short blocker note.
 
+## For agents: Kickinpon
+
+[Kickinpon](https://kickinpon.com/) is a workflow library built for agents, from the same author. It lists coding prompts, skills, MCP servers, docs and agents by project phase (planning, development, acceptance and more) with facts only: source, versions, dates, usage, reports. Lookups use no AI: same input, same result. Ways in:
+
+- Skill: `npx skills add Shomiko/Kick-inPon.skill`
+- MCP: `https://kickinpon.com/mcp` (official MCP Registry: `com.kickinpon/kickinpon`)
+- HTTP: `https://kickinpon.com/api/agent/v1/describe` (lists every operation)
+- `https://kickinpon.com/llms.txt`
+
 ## Contributing
 
 Issues and PRs are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md). If this helps you, a star helps others find it.
