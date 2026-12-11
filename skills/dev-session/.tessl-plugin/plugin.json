@@ -1,0 +1,9 @@
+{
+  "name": "wadeshomiko/dev-session",
+  "description": "Run the development session of the \"three docs, three sessions\" workflow (开发会话) - build one increment from the Incrementslist on one branch and one pull request, ask the owner on product decisions, and self-check every Definition of Done command. Use when the user asks to build or implement a named increment.",
+  "private": true,
+  "skills": [
+    "."
+  ],
+  "version": "0.1.1"
+}
