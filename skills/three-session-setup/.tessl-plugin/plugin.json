@@ -1,9 +1,9 @@
 {
   "name": "wadeshomiko/three-session-setup",
-  "description": "Add the \"three docs, three sessions\" workflow to a repository (安装三会话工作流) - copies the AGENTS.md rules, Product Backlog, Definition of Done and Incrementslist templates, and the rule-files anti-tamper GitHub Actions check. Use when the user wants to set up this workflow in a project.",
+  "description": "Install the \"three docs, three sessions\" AI coding workflow (安装三会话工作流) into a repository - copy the AGENTS.md rules, Product Backlog, Definition of Done and Incrementslist templates, add the rule-files anti-tamper GitHub Actions check, and verify the setup. Use when the user wants to set up, install, bootstrap or add this plan-build-accept workflow to a new or existing project, or asks how to start using the three-session workflow.",
   "private": true,
   "skills": [
     "."
   ],
-  "version": "0.1.1"
+  "version": "0.1.2"
 }
