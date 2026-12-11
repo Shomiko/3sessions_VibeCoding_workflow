@@ -1,0 +1,9 @@
+{
+  "name": "wadeshomiko/accept-session",
+  "description": "Run the acceptance session of the \"three docs, three sessions\" workflow (验收会话) - independently check one increment's pull request against its Incrementslist scope and the Definition of Done, merge if all pass and the rules allow, otherwise send failures back, and stop after two failures in a row. Use when the user asks to accept, verify or check an increment's PR.",
+  "private": true,
+  "skills": [
+    "."
+  ],
+  "version": "0.1.1"
+}
