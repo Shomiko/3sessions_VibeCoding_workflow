@@ -1,0 +1,9 @@
+{
+  "name": "wadeshomiko/plan-session",
+  "description": "Run the planning session of the \"three docs, three sessions\" workflow (规划会话) - agree goals and terms with the owner, then draft or revise the Product Backlog, Definition of Done and Incrementslist as proposals the owner approves. Use when the user starts a project or wants to change its rules.",
+  "private": true,
+  "skills": [
+    "."
+  ],
+  "version": "0.1.1"
+}
