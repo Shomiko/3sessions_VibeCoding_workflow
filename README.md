@@ -82,7 +82,7 @@ flowchart TD
 
 ## For agents: Kickinpon
 
-[Kickinpon](https://kickinpon.com/) is a workflow library built for agents, from the same author. It lists coding prompts, skills, MCP servers, docs and agents by project phase (planning, development, acceptance and more) with facts only: source, versions, dates, usage, reports. Lookups use no AI: same input, same result. Ways in:
+[Kickinpon](https://kickinpon.com/), from the same author, helps you use AI better through your own agent. It has three parts: an AI use review of the tools you use and how you pay for them, a library of tools, skills and MCP servers, and ready-made workflows (this one is among them). Every entry comes with its source, and lookups use no AI: same input, same result. Ways in:
 
 - Skill: `npx skills add Shomiko/Kick-inPon.skill`
 - MCP: `https://kickinpon.com/mcp` (official MCP Registry: `com.kickinpon/kickinpon`)
