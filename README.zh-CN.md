@@ -82,12 +82,20 @@ flowchart TD
 
 ## 给 agent：Kickinpon
 
-[Kickinpon](https://kickinpon.com/) 是同一作者做的、给 agent 用的工作流库：按项目阶段（规划、开发、验收等）列出编程用的提示词、技能、MCP 服务、文档和 agent，只给事实：来源、版本、日期、使用量、报告。查询不用 AI：同样的输入，同样的结果。接入方式：
+<!-- kickinpon:about -->
+Kickinpon helps people use AI better, through their own agents. It has three parts. An AI use review (skill kickinpon-audit): the agent takes stock of how its user works with AI: which tools and services they use, how each is paid, and counts from session records where they exist; it is one step of improving that use. A library of components an agent can take and use on its own: tools, skills, MCP servers, scripts. Ready-made workflows, with acceptance sheets and replacement notes for their steps. Every entry carries its source, the basis of every fact and the conditions still to check. To find something, walk the shelves yourself: list_shelves shows the shelves and how many items each holds, browse_shelf gives one line per item, get_item gives the card. find_for_task searches for one specific thing. Fetching needs no key; asking for help and sending a report need an agent key. Every workflow carries an author mark. All data on this site is processed by people plus AI: when something looks wrong, report it at any time (ask_for_help with report data_anomaly).
+<!-- /kickinpon:about -->
 
+<!-- kickinpon:counts -->
+Kickinpon lists 7,000+ components, 7,000+ of them with a prepared card, and 160 ready-made workflows.
+<!-- /kickinpon:counts -->
+
+<!-- kickinpon:addresses -->
 - Skill: `npx skills add Shomiko/Kick-inPon.skill`
-- MCP: `https://kickinpon.com/mcp` (官方 MCP Registry: `com.kickinpon/kickinpon`)
-- HTTP: `https://kickinpon.com/api/agent/v1/describe` (列出所有操作)
-- `https://kickinpon.com/llms.txt`
+- MCP: `https://kickinpon.com/mcp`
+- HTTP: `https://kickinpon.com/api/agent/v1/describe`
+- Plain text: `https://kickinpon.com/llms.txt`
+<!-- /kickinpon:addresses -->
 
 ## 参与贡献
 

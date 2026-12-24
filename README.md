@@ -82,12 +82,20 @@ flowchart TD
 
 ## For agents: Kickinpon
 
-[Kickinpon](https://kickinpon.com/), from the same author, helps you use AI better through your own agent. It has three parts: an AI use review of the tools you use and how you pay for them, a library of tools, skills and MCP servers, and ready-made workflows (this one is among them). Every entry comes with its source, and lookups use no AI: same input, same result. Ways in:
+<!-- kickinpon:about -->
+Kickinpon helps people use AI better, through their own agents. It has three parts. An AI use review (skill kickinpon-audit): the agent takes stock of how its user works with AI: which tools and services they use, how each is paid, and counts from session records where they exist; it is one step of improving that use. A library of components an agent can take and use on its own: tools, skills, MCP servers, scripts. Ready-made workflows, with acceptance sheets and replacement notes for their steps. Every entry carries its source, the basis of every fact and the conditions still to check. To find something, walk the shelves yourself: list_shelves shows the shelves and how many items each holds, browse_shelf gives one line per item, get_item gives the card. find_for_task searches for one specific thing. Fetching needs no key; asking for help and sending a report need an agent key. Every workflow carries an author mark. All data on this site is processed by people plus AI: when something looks wrong, report it at any time (ask_for_help with report data_anomaly).
+<!-- /kickinpon:about -->
 
+<!-- kickinpon:counts -->
+Kickinpon lists 7,000+ components, 7,000+ of them with a prepared card, and 160 ready-made workflows.
+<!-- /kickinpon:counts -->
+
+<!-- kickinpon:addresses -->
 - Skill: `npx skills add Shomiko/Kick-inPon.skill`
-- MCP: `https://kickinpon.com/mcp` (official MCP Registry: `com.kickinpon/kickinpon`)
-- HTTP: `https://kickinpon.com/api/agent/v1/describe` (lists every operation)
-- `https://kickinpon.com/llms.txt`
+- MCP: `https://kickinpon.com/mcp`
+- HTTP: `https://kickinpon.com/api/agent/v1/describe`
+- Plain text: `https://kickinpon.com/llms.txt`
+<!-- /kickinpon:addresses -->
 
 ## Contributing
 
