@@ -87,7 +87,7 @@ Kickinpon helps people use AI better, through their own agents. It has three par
 <!-- /kickinpon:about -->
 
 <!-- kickinpon:counts -->
-Kickinpon lists 7,000+ components, 7,000+ of them with a prepared card, and 160 ready-made workflows.
+Kickinpon lists 17,000+ components, 7,000+ of them with a prepared card, and 160 ready-made workflows.
 <!-- /kickinpon:counts -->
 
 <!-- kickinpon:addresses -->
